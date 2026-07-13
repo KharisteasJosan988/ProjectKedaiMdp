@@ -36,6 +36,8 @@
                             <div class="card shadow-lg border-0 rounded-lg mt-5">
                                 <div class="card-header bg-secondary">
                                     <h3 class="text-center text-white my-4">Login Kedai Mdp</h3>
+                                    <h6 class="text-center text-white">Email & Password (ADMIN) : admin@mail.com</h6>
+                                    <h6 class="text-center text-white">Email & Password (CUSTOMER) : user1@mail.com</h6>
                                 </div>
                                 <div class="card-body">
                                     @if ($errors->any())

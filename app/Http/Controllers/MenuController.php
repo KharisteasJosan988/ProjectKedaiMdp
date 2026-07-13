@@ -14,7 +14,7 @@ class MenuController extends Controller
         $menus = Menu::all();
 
         foreach ($menus as $menu) {
-            $menu->gambar_url = asset('menu_images/' . $menu->gambar);
+            $menu->gambar_url = asset($menu->gambar);
         }
 
         return view('backend.menus.index', compact('menus'));

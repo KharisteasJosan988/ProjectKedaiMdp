@@ -26,11 +26,6 @@ class DatabaseSeeder extends Seeder
                 ['name' => 'Admin', 'email' => 'admin@mail.com', 'password' => bcrypt('admin@mail.com'), 'role' => 'admin'],
             ]
         );
-        DB::table('admins')->insert(
-            [
-                ['name' => 'Admin', 'email' => 'nuel@gmail.com', 'password' => bcrypt('admin'), 'role' => 'admin'],
-            ]
-        );
 
         DB::table('users')->insert(
             [
@@ -42,5 +37,10 @@ class DatabaseSeeder extends Seeder
                 'name' => 'User 2', 'email' => 'user2@mail.com', 'password' => bcrypt('user2@mail.com')
             ]
         );
+
+        $this->call([
+            MenuSeeder::class,
+            GaleriSeeder::class,
+        ]);
     }
 }
